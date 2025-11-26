@@ -1,0 +1,7 @@
+-r requirements.txt
+
+pytest==9.0.1
+pytest-django==4.11.1
+pytest-cov==7.0.0
+pip-audit==2.9.0
+safety==3.7.0
