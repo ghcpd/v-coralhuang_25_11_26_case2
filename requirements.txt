@@ -1,8 +1,11 @@
-Django==2.1.5
-requests==2.20.0
-pandas==0.25.3
-numpy==1.16.2
-scipy==1.2.1
-psycopg2==2.7.6
-celery==4.2.1
-urllib3==1.24.2
+Django==4.2.26
+requests==2.32.5
+pandas==2.2.3
+numpy==1.26.3
+urllib3==2.5.0
+
+# Dev dependencies
+pytest
+pytest-django
+pip-audit
+pipdeptree
