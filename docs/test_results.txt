@@ -1,0 +1,8 @@
+﻿.....                                                                    [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\django\conf\__init__.py:241
+  C:\Bug_Bash\25_11_26\v-coralhuang_25_11_26_case2\.venv\Lib\site-packages\django\conf\__init__.py:241: RemovedInDjango50Warning: The default value of USE_TZ will change from False to True in Django 5.0. Set USE_TZ to False in your project settings if you want to keep the current default behavior.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+5 passed, 1 warning in 0.89s
